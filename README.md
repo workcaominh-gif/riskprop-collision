@@ -4,7 +4,11 @@ The two-frame network (an image branch plus a motion branch on optical flow and 
 
 ## Demo
 
-![Demo: this model's risk on three Nexar clips](media/demo.gif)
+<!-- inline-videos -->
+**Demo video** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/3f32f9be-a29b-4eb9-b062-4b04ddf98d4f
+
 
 [Demo video, mp4](media/demo.mp4). Left: a Nexar clip (10 s). Right: this model's saved risk over time, its warning level (yellow line, 0.406) and danger level (red line, 0.589), the annotator's alert time and the marked collision. Only saved model outputs are drawn (`demo_data/clips.json`); nothing is predicted when you render. Re-render with `python scripts/render_demo.py --out media/demo.mp4`.
 
